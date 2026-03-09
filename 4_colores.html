@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafío 3 - Colores Interactivos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Colores Interactivos</h1>
+            <p>Haz clic sobre las cajas para pintarlas de negro.</p>
+            <a href="index.html" class="btn-agregar"
+                style="text-decoration: none; display: inline-block; margin-top: 1rem; margin-bottom: 1rem;">Volver al
+                Menú</a>
+        </header>
+
+        <section class="content" style="grid-template-columns: 1fr; place-items: center;">
+            <div class="box-container">
+                <div id="azul" class="color-box" style="background-color: blue;">azul</div>
+                <div id="rojo" class="color-box" style="background-color: red;">rojo</div>
+                <div id="verde" class="color-box" style="background-color: green;">verde</div>
+                <div id="amarillo" class="color-box" style="background-color: yellow; color: black;">amarillo</div>
+            </div>
+
+            <div class="instruction-panel" style="margin-top: 2rem; width: 100%;">
+                <ul>
+                    <li>Presiona <code>a</code>, <code>s</code>, o <code>d</code> para pintar el cuadro central.</li>
+                    <li>Presiona <code>q</code>, <code>w</code>, o <code>e</code> para crear nuevos cuadros.</li>
+                </ul>
+            </div>
+
+            <div id="key" class="color-box">
+                Presiona una tecla
+            </div>
+
+            <div id="dinamyc-box-container" class="box-container">
+            </div>
+
+        </section>
+    </div>
+
+    <script src="assets/js/colores.js"></script>
+</body>
+
+</html>
